@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MY-AI-MINKO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="logo">M</div><div><h1>MY-AI-MINKO</h1><p>مساحة عملك الذكية</p></div></header>
+    <section id="auth" class="panel">
+      <h2>تسجيل الدخول</h2>
+      <p>استخدم البريد وكلمة المرور اللذين أنشأتهما في Firebase.</p>
+      <label>البريد الإلكتروني<input id="email" type="email" autocomplete="username"></label>
+      <label>كلمة المرور<input id="password" type="password" autocomplete="current-password"></label>
+      <button id="login">دخول</button>
+      <p id="authMsg" class="msg" role="status"></p>
+    </section>
+    <section id="workspace" class="panel hidden">
+      <div class="bar"><h2>مساعد MY-AI-MINKO</h2><button id="logout" class="secondary">تسجيل الخروج</button></div>
+      <p id="account"></p>
+      <label>اكتب المهمة المطلوبة<textarea id="prompt" rows="5" placeholder="اكتب ما تريد إنجازه..."></textarea></label>
+      <button id="send">إرسال المهمة</button>
+      <p id="taskMsg" class="msg" role="status"></p>
+      <div id="answer" class="answer"></div>
+      <p class="hint">نسخة الربط الأولي: تسجيل الدخول يعمل بعد إعداد Firebase. محرك الذكاء الاصطناعي وتنفيذ الملفات غير موصولين بعد.</p>
+    </section>
+    <footer>نسخة أولية خاصة بالمدير — لا يوجد تسجيل عملاء أو دفع في هذه المرحلة.</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
