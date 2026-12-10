@@ -1,3 +1,4 @@
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
 
 import {
@@ -91,7 +92,8 @@ sendBtn.addEventListener("click", async () => {
   }
 
   sendBtn.disabled = true;
-  taskMsg.textContent = "جاري إرسال المهمة إلى محرك الذكاء الاصطناعي...";
+  taskMsg.textContent =
+    "جاري إرسال المهمة إلى محرك الذكاء الاصطناعي...";
 
   try {
     const token = await currentUser.getIdToken();
