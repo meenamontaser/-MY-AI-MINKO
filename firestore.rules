@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // مبدئيًا: لا وصول مباشر من المتصفح حتى نضيف قواعد دقيقة ومختبرة.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
